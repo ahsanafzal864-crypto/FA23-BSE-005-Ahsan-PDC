@@ -89,7 +89,7 @@ python client_gui.py
 ![image alt](https://github.com/ahsanafzal864-crypto/FA23-BSE-005-Ahsan-PDC/blob/main/distributed-gpu-offloading/Images/2.png?raw=true)
 
 ### 3. Server Daemon Execution
-![image alt]()
+![image alt](https://github.com/ahsanafzal864-crypto/FA23-BSE-005-Ahsan-PDC/blob/main/distributed-gpu-offloading/Images/3.png?raw=true)
 
 ### 4. System Demo
 
