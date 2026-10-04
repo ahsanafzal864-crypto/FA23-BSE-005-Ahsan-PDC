@@ -83,7 +83,7 @@ python client_gui.py
 ## 5. Demonstration & Evidence
 
 ### 1. Latency Handshake
-![image alt]()
+![image alt](https://github.com/ahsanafzal864-crypto/FA23-BSE-005-Ahsan-PDC/blob/main/distributed-gpu-offloading/Images/1.png?raw=true)
 
 ### 2. Client GUI & Progress Tracking
 ![image alt]()
