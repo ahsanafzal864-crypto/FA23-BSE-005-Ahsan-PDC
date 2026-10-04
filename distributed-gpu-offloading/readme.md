@@ -1,4 +1,4 @@
-# Distributed GPU Offloading & Video Transcoding System
+# Distributed GPU Offloading 
 
 ---
 
@@ -92,7 +92,7 @@ python client_gui.py
 ![image alt](https://github.com/ahsanafzal864-crypto/FA23-BSE-005-Ahsan-PDC/blob/main/distributed-gpu-offloading/Images/3.png?raw=true)
 
 ### 4. System Demo
-
+https://drive.google.com/file/d/1sZWHwtc_W2Mjpf2IM0c6ARkkO0fOLZSZ/view?usp=sharing
 
 ---
 
