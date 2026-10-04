@@ -83,16 +83,16 @@ python client_gui.py
 ## 5. Demonstration & Evidence
 
 ### 1. Latency Handshake
-![Handshake Latency](assets/gui_handshake.png)
+![image alt]()
 
 ### 2. Client GUI & Progress Tracking
-![Live Transcoding GUI](assets/live_transcode.png)
+![image alt]()
 
 ### 3. Server Daemon Execution
-![Server Daemon Logs](assets/server_terminal.png)
+![image alt]()
 
 ### 4. System Demo
-![Offload Demo](assets/demo.gif)
+
 
 ---
 
