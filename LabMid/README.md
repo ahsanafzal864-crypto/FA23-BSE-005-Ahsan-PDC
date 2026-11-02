@@ -148,7 +148,9 @@ cancelled and the user must resubmit (no job-resume).
 
 ## 6. Demo
 
-_Add your screenshots / GIFs here:_
+_ screenshots / videos here:_
+![image alt]()
+![image alt]()
 ![image alt]()
 
 
