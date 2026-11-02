@@ -1,6 +1,6 @@
 # Custom Distributed Task Offloading & Remote GPU Rendering System
 
-**Cteam:** client computer operated by Ahsan (005) 
+**team:** client computer operated by Ahsan (005) 
            server computer is operated by Muddasir (011)
            
 **CSC-334: Parallel and Distributed Computing**
