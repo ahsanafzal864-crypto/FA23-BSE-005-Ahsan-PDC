@@ -1,35 +1,88 @@
-# LANShare - LAN-Based File Transfer (Assignment 02)
+<div align="center">
 
-Python + PySide6 + sockets. Do PCs ke beech Ethernet cable se file/folder transfer, bina USB aur bina internet ke.
+# Muhammad Ahsan
+# Reg No: FA23-BSE-005
 
-## Run
-    pip install -r requirements.txt
-    python app.py
-(Dono PCs par chalayein.)
+# Partner Name: _________________
+# Reg No: _________________
 
-## Use
-1. Dono PCs ko LAN cable se connect karein (direct cable par Windows khud 169.254.x.x IP de deta hai, koi IP configuration nahi chahiye).
-2. PC-B: **Receiver** tab -> save folder chunein -> **Start Receiver**.
-3. PC-A: **Sender** tab -> Add Files / Add Folder -> **Scan for PCs** -> receiver select -> **Start Transfer**.
-   (Scan na kare to Receiver tab par dikhaya gaya IP manually likh dein.)
-4. Real-time progress, speed, History tab mein log.
+</div>
 
-## EXE banana
-`build_exe.bat` chalayein -> `dist\LANShare.exe`
+---
 
-## Firewall
-Pehli baar Windows Firewall popup aaye to **Allow** karein (TCP 50505, UDP 50506), warna scan/connect fail hoga.
+<div align="center">
 
-## Features
-- File + folder (subfolders ke sath) transfer, multi-file
-- Auto-discover PCs (UDP broadcast) + manual IP
-- Real-time progress bar aur speed
-- Error handling: connection fail, cancel, disk space, size mismatch, unsafe path rejection
-- Bonus: ZIP compress & send, transfer history log, auto-discovery
+# LANShare - LAN-Based File Transfer Software
+### Assignment 02
 
-## Files
-- core.py - networking engine (sockets, protocol, discovery)
-- app.py - GUI (Sender / Receiver / History)
+</div>
 
-## Experiments (report ke liye)
-Large folder, alag-alag file sizes par speed, multi-file transfer, bina IP config ke (direct cable).
+## 1. Introduction
+LANShare is a lightweight Python desktop application that transfers files and folders directly between two PCs over a LAN (Ethernet) cable. No USB drive and no internet connection is needed. One PC works as the **Sender** and the other as the **Receiver**.
+
+## 2. Features
+- File and folder transfer (subfolders included), multiple files at once
+- Auto-discovery of connected PCs (UDP broadcast) plus manual IP option
+- Real-time progress bar and transfer speed
+- Error handling (connection failure, cancel, low disk space, size mismatch, unsafe paths)
+- Bonus: ZIP compress and send, transfer history log
+
+## 3. Technologies Used
+| Part | Technology |
+|------|-----------|
+| Language | Python |
+| GUI | PySide6 |
+| Networking | Socket programming (TCP for transfer, UDP for discovery) |
+| File handling | os, shutil, zipfile |
+| EXE build | PyInstaller |
+
+## 4. How It Works
+1. The Receiver opens port 50505 and waits for a connection.
+2. The Sender connects and sends a header (file names, paths, sizes).
+3. The Sender streams the data in 1 MB chunks.
+4. The Receiver saves the files and checks each file size at the end.
+
+## 5. Installation and Run
+```
+pip install -r requirements.txt
+python app.py
+```
+Run the app on both PCs.
+
+1. Connect both PCs with a LAN cable.
+2. **Receiver PC:** open the Receiver tab, choose a save folder, click **Start Receiver**.
+3. **Sender PC:** open the Sender tab, add files/folders, click **Scan for PCs** (or type the receiver IP), then **Start Transfer**.
+4. If Windows Firewall asks, click **Allow** (TCP 50505, UDP 50506).
+
+To build an EXE run `build_exe.bat`, the output is `dist\LANShare.exe`.
+
+## 6. Screenshots
+
+### Sender Screen
+![Sender Screen](screenshots/sender.png)
+
+### Receiver Screen
+![Receiver Screen](screenshots/receiver.png)
+
+### Transfer in Progress (speed and progress bar)
+![Transfer Progress](screenshots/progress.png)
+
+### Transfer History
+![History](screenshots/history.png)
+
+## 7. Experiments and Results
+| Experiment | File / Folder Size | Time | Speed |
+|-----------|--------------------|------|-------|
+| Large folder | | | |
+| Single large file | | | |
+| Many small files | | | |
+| Without IP configuration (direct cable) | | | |
+
+## 8. Project Files
+- `app.py` - GUI (Sender / Receiver / History)
+- `core.py` - networking engine (sockets, protocol, discovery)
+- `requirements.txt` - dependencies
+- `build_exe.bat` - builds the EXE
+
+## 9. Conclusion
+LANShare provides a simple, fast, plug-and-play way to move files and folders between two computers using only a LAN cable.
