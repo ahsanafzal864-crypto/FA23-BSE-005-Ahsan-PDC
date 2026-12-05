@@ -1,21 +1,13 @@
 <div align="center">
 
-# Muhammad Ahsan
-# Reg No: FA23-BSE-005
+# LANShare - LAN-Based File Transfer Software
+### Assignment 02
 
-# Partner Name: _________________
-# Reg No: _________________
+**Muhammad Ahsan** (FA23-BSE-005) &nbsp;|&nbsp; **Partner Name: ____________** (Reg No: ____________)
 
 </div>
 
 ---
-
-<div align="center">
-
-# LANShare - LAN-Based File Transfer Software
-### Assignment 02
-
-</div>
 
 ## 1. Introduction
 LANShare is a lightweight Python desktop application that transfers files and folders directly between two PCs over a LAN (Ethernet) cable. No USB drive and no internet connection is needed. One PC works as the **Sender** and the other as the **Receiver**.
