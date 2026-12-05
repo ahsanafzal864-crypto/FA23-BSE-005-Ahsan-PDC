@@ -63,12 +63,11 @@ To build an EXE run `build_exe.bat`, the output is `dist\LANShare.exe`.
 ![History](https://github.com/ahsanafzal864-crypto/FA23-BSE-005-Ahsan-PDC/blob/main/LanShare/Images/history.png?raw=true)
 
 ## 7. Experiments and Results
-| Experiment | File / Folder Size | Time | Speed |
-|-----------|--------------------|------|-------|
-| Large folder | | | |
-| Single large file | | | |
-| Many small files | | | |
-| Without IP configuration (direct cable) | | | |
+| Experiment | Files | Total Size | Time | Average Speed |
+|-----------|-------|-----------|------|---------------|
+| Large folder | 20 | 190.73 MB | 0.19 s | 1023.00 MB/s |
+| Single large file | 1 | 190.73 MB | 0.20 s | 939.19 MB/s |
+| Many small files | 1000 | 9.77 MB | 0.90 s | 10.87 MB/s |
 
 ## 8. Project Files
 - `app.py` - GUI (Sender / Receiver / History)
