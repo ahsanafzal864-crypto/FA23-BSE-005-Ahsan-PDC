@@ -51,7 +51,7 @@ To build an EXE run `build_exe.bat`, the output is `dist\LANShare.exe`.
 ## 6. Screenshots
 
 ### Sender Screen
-![Sender Screen](screenshots/sender.png)
+![Sender Screen](https://github.com/ahsanafzal864-crypto/FA23-BSE-005-Ahsan-PDC/blob/main/LanShare/Images/Sender.png?raw=true)
 
 ### Receiver Screen
 ![Receiver Screen](screenshots/receiver.png)
