@@ -54,7 +54,7 @@ To build an EXE run `build_exe.bat`, the output is `dist\LANShare.exe`.
 ![Sender Screen](https://github.com/ahsanafzal864-crypto/FA23-BSE-005-Ahsan-PDC/blob/main/LanShare/Images/Sender.png?raw=true)
 
 ### Receiver Screen
-![Receiver Screen](screenshots/receiver.png)
+![Receiver Screen](https://github.com/ahsanafzal864-crypto/FA23-BSE-005-Ahsan-PDC/blob/main/LanShare/Images/Receicer.png?raw=true)
 
 ### Transfer in Progress (speed and progress bar)
 ![Transfer Progress](screenshots/progress.png)
