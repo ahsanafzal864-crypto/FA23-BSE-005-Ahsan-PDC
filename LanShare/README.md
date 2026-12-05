@@ -60,7 +60,7 @@ To build an EXE run `build_exe.bat`, the output is `dist\LANShare.exe`.
 ![Transfer Progress](screenshots/progress.png)
 
 ### Transfer History
-![History](screenshots/history.png)
+![History](https://github.com/ahsanafzal864-crypto/FA23-BSE-005-Ahsan-PDC/blob/main/LanShare/Images/history.png?raw=true)
 
 ## 7. Experiments and Results
 | Experiment | File / Folder Size | Time | Speed |
