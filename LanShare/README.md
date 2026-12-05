@@ -3,7 +3,7 @@
 # LANShare - LAN-Based File Transfer Software
 ### Assignment 02
 
-**Muhammad Ahsan** (FA23-BSE-005) &nbsp;|&nbsp; **Partner Name: ____________** (Reg No: ____________)
+**Muhammad Ahsan** (FA23-BSE-005) &nbsp;|&nbsp; **Muhammad Mueen** (FA23-BSE-028)
 
 </div>
 
