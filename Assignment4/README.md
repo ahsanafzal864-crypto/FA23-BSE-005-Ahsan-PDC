@@ -158,7 +158,7 @@ Machine: `<CPU model>, <cores/threads>, <RAM>`  |  Dataset: `<N images, X GB>`  
 ## Screenshots
 
 Add to `screenshots/` and reference them here:
-* `gui_overview.png` - full window with telemetry gauges
+* https://github.com/ahsanafzal864-crypto/FA23-BSE-005-Ahsan-PDC/blob/main/Assignment4/Pictures/1.png?raw=true - full window with telemetry gauges
 * `benchmark_graph.png` - final Tp / S / E graphs
 * `multicore_usage.gif` - screen recording showing all CPU core gauges and RAM rising during a run
 
