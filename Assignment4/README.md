@@ -8,7 +8,6 @@ A desktop application (CustomTkinter) that loads a large batch of high-resolutio
 pixel data between processes, and benchmarks **single-core vs multi-core** execution with live
 telemetry and speedup / efficiency graphs.
 
-> Screenshots and GIFs go in `screenshots/` (see [Screenshots](#screenshots)).
 
 ---
 
@@ -158,9 +157,9 @@ Machine: `<CPU model>, <cores/threads>, <RAM>`  |  Dataset: `<N images, X GB>`  
 ## Screenshots
 
 Add to `screenshots/` and reference them here:
-* https://github.com/ahsanafzal864-crypto/FA23-BSE-005-Ahsan-PDC/blob/main/Assignment4/Pictures/1.png?raw=true - full window with telemetry gauges
+*(https://github.com/ahsanafzal864-crypto/FA23-BSE-005-Ahsan-PDC/blob/main/Assignment4/Pictures/1.png?raw=true)  - full window with telemetry gauges
 * https://github.com/ahsanafzal864-crypto/FA23-BSE-005-Ahsan-PDC/blob/main/Assignment4/Pictures/2.png?raw=true - final Tp / S / E graphs
-* `multicore_usage.gif` - screen recording showing all CPU core gauges and RAM rising during a run
+
 
 ## Troubleshooting
 * **`ModuleNotFoundError: tkinter`** - install Tk (`sudo apt install python3-tk`).
