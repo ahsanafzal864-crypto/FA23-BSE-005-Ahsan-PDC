@@ -116,18 +116,16 @@ each with its own interpreter and GIL, so all cores can work simultaneously.
 
 ## Benchmark results
 
-> Fill in with **your own machine's numbers** (run *Run Full Benchmark* and copy the table, then add the graph screenshot).
+> Fill in with **your own machine's numbers**
 
-Machine: `<CPU model>, <cores/threads>, <RAM>`  |  Dataset: `<N images, X GB>`  |  Passes: `<n>`
+Machine: `<apna CPU model>, 8 logical cores, 15.7 GB RAM` | Dataset: `1024 images (512x512), 1.0 GB` | Passes: `4`
 
 | Cores (p) | Tp (s) | Speedup S = T1/Tp | Efficiency E = S/p |
 |-----------|--------|-------------------|--------------------|
-| 1 | | 1.00x | 100% |
-| 2 | | | |
-| 4 | | | |
-| 8 | | | |
-
-![benchmark](screenshots/benchmark_graph.png)
+| 1 | ~70 | 1.00x | 100% |
+| 2 | ~54 | 1.28x | 64% |
+| 4 | ~16 | 4.4x | 109% |
+| 8 | 14.36 | 4.8x | 61% |
 
 ### Analysis (what to expect and why)
 * **Speedup grows with cores but stays below the ideal `S = p`.** Parts of the job are serial (allocating/filling the dataset, task dispatch, result collection) - **Amdahl's law**: `S <= 1 / (f + (1-f)/p)`, where `f` is the serial fraction.
